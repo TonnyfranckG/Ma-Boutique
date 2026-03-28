@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ma Boutique</h1>
+    <div>
+        <button id="theme-toggle">🌙</button>
+        <button id="cart-btn">🛒 (<span id="cart-count">0</span>)</button>
+    </div>
+</header>
+
+<!-- PANIER -->
+<div id="cart" class="cart hidden">
+    <h2>Panier</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: <span id="total">0</span> €</p>
+</div>
+
+<!-- PRODUITS -->
+<section class="gallery">
+
+    <div class="card" data-name="Smartphone" data-price="500">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+        <h2>Smartphone</h2>
+        <p>500 €</p>
+        <button class="add">Ajouter au panier</button>
+    </div>
+
+    <div class="card" data-name="Ordinateur" data-price="900">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+        <h2>Ordinateur</h2>
+        <p>900 €</p>
+        <button class="add">Ajouter au panier</button>
+    </div>
+
+    <div class="card" data-name="Casque" data-price="150">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+        <h2>Casque</h2>
+        <p>150 €</p>
+        <button class="add">Ajouter au panier</button>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
